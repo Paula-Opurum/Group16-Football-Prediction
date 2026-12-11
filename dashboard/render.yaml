@@ -1,8 +1,0 @@
-
-services:
-  - type: web
-    name: group16-epl-dashboard
-    runtime: python
-    buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn app:server
-    plan: free
